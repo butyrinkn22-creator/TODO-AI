@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "title": "Виконати курс по TypeScript.",
+    "id": 3,
+    "completed": false
+  },
+  {
+    "title": "Виконати курс по менеджменту.",
+    "id": 5,
+    "completed": false
+  },
+  {
+    "title": "Виконати курс по AI.",
+    "id": 6,
+    "completed": true
+  }
+]
